@@ -3,19 +3,19 @@
   "platform-tools": {
     "darwin": {
       "url": "https://dl.google.com/android/repository/platform-tools-latest-darwin.zip",
-      "sha256": null,
+      "sha256": "ee39ad5967e95c2a07f04dbcbde96b1a0c916ba376096db5d2f498b7727a5d1d",
       "size": null,
       "updated": null
     },
     "linux": {
       "url": "https://dl.google.com/android/repository/platform-tools-latest-linux.zip",
-      "sha256": null,
+      "sha256": "d230f13842f60f782a8645f9c813f8f845bf36089ea7289f28c48f17979313f1",
       "size": null,
       "updated": null
     },
     "win32": {
       "url": "https://dl.google.com/android/repository/platform-tools-latest-windows.zip",
-      "sha256": null,
+      "sha256": "45f4d63113e895ebde0c90f194099a4676b6ac653bd28d54314a9e022bbc1a99",
       "size": null,
       "updated": null
     }
@@ -25,9 +25,19 @@
     "note": "Fetched via GitHub releases API at install time. Verified by looking for a matching .sha256 sibling asset on the release; if none, the install refuses unless an entry is pinned below.",
     "pinned": {
       "version": null,
-      "darwin": { "asset": null, "sha256": null },
-      "linux": { "asset": null, "sha256": null },
-      "win32": { "asset": null, "sha256": null }
+      "darwin": {
+        "asset": null,
+        "sha256": null
+      },
+      "linux": {
+        "asset": null,
+        "sha256": null
+      },
+      "win32": {
+        "asset": null,
+        "sha256": null
+      }
     }
-  }
+  },
+  "last-updated": "2026-08-16T00:35:22Z"
 }
